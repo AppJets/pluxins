@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><defs>
+<linearGradient id="c" x1="0" y1="1" x2="0" y2="23" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#d7dbe1"/>
+<stop offset=".5" stop-color="#5d636d"/><stop offset=".72" stop-color="#f2f4f7"/>
+<stop offset="1" stop-color="#7c838d"/></linearGradient>
+<linearGradient id="a" x1="0" y1="1" x2="0" y2="23" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#e8fbff"/><stop offset=".45" stop-color="#5fe1ff"/><stop offset="1" stop-color="#1aa6d6"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a3d44"/><stop offset=".45" stop-color="#121317"/><stop offset="1" stop-color="#050506"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#26282e"/><stop offset=".55" stop-color="#0f1013"/><stop offset="1" stop-color="#08090a"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a3a9b2"/><stop offset=".5" stop-color="#2c2f35"/><stop offset="1" stop-color="#5f656e"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="f" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.1"/></filter>
+</defs><g transform="translate(5 5) scale(2.25)"><g fill="none" stroke="#25cfff" stroke-width="3.8000000000000003" stroke-linecap="round" stroke-linejoin="round" opacity=".75" filter="url(#f)"><path d="M11 3H9" /></g><g fill="none" stroke="#050506" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /> <path d="m14 7 3 3" /> <path d="M5 6v4" /> <path d="M19 14v4" /> <path d="M10 2v2" /> <path d="M7 8H3" /> <path d="M21 16h-4" /> <path d="M11 3H9" /></g><g stroke="url(#c)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /> <path d="m14 7 3 3" /> <path d="M5 6v4" /> <path d="M19 14v4" /> <path d="M10 2v2" /> <path d="M7 8H3" /> <path d="M21 16h-4" /> </g><g stroke="url(#a)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M11 3H9" /></g><g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" transform="translate(-.15 -.25)"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /> <path d="m14 7 3 3" /> <path d="M5 6v4" /> <path d="M19 14v4" /> <path d="M10 2v2" /> <path d="M7 8H3" /> <path d="M21 16h-4" /> <path d="M11 3H9" /></g></g></svg>

@@ -13,6 +13,10 @@ function initNavbar() {
   const navbar = document.getElementById('navbar');
   let lastScroll = 0;
 
+  if (document.querySelector('#hero.hero-dark')) {
+    navbar.classList.add('nav-on-dark');
+  }
+
   window.addEventListener('scroll', () => {
     const currentScroll = window.scrollY;
 
@@ -716,6 +720,15 @@ function initHeroShowcase() {
       startShowcaseAutoplay();
     });
   });
+
+  // Clicking a product in the hero's bottom bar also syncs the carousel
+  document.querySelectorAll('.hero-product-tab[data-slide]').forEach(tab => {
+    tab.addEventListener('click', () => {
+      currentShowcaseSlide = parseInt(tab.dataset.slide, 10);
+      renderShowcaseSlide(currentShowcaseSlide);
+      startShowcaseAutoplay();
+    });
+  });
 }
 
 function startShowcaseAutoplay() {
@@ -735,6 +748,21 @@ function renderShowcaseSlide(index) {
   document.querySelectorAll('.app-showcase-dot').forEach((dot, i) => {
     dot.classList.toggle('active', i === index);
   });
+  document.querySelectorAll('.hero-product-tab[data-slide]').forEach((tab, i) => {
+    tab.classList.toggle('active', i === index);
+  });
+  document.querySelectorAll('.hero-thumb-slide').forEach((el, i) => {
+    el.classList.toggle('active', i === index);
+  });
+
+  const card = document.getElementById('app-showcase');
+  if (card) card.style.setProperty('--accent', slide.color);
+  const swapEl = document.getElementById('app-showcase-audience');
+  if (swapEl) {
+    swapEl.classList.remove('hero-swap');
+    void swapEl.offsetWidth; // restart the entrance animation
+    swapEl.classList.add('hero-swap');
+  }
 
   const urlLink = document.getElementById('app-showcase-url');
   const urlText = document.getElementById('app-showcase-url-text');
@@ -749,5 +777,49 @@ function renderShowcaseSlide(index) {
   if (audience) audience.textContent = slide.audience;
   if (nameText) nameText.textContent = slide.name;
   if (tag) tag.textContent = slide.tag;
+
+  // Tint the hero's background blobs to match the active app
+  const blob1 = document.getElementById('hero-blob-1');
+  const blob2 = document.getElementById('hero-blob-2');
+  if (blob1) blob1.style.background = hexToRgba(slide.color, 0.48);
+  if (blob2) blob2.style.background = hexToRgba(slide.color, 0.3);
 }
 
+function hexToRgba(hex, alpha) {
+  const n = parseInt(hex.replace('#', ''), 16);
+  const r = (n >> 16) & 255;
+  const g = (n >> 8) & 255;
+  const b = n & 255;
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
+
+
+// ═══════════════ STAT BAND COUNT-UP ═══════════════
+function initCountUp() {
+  const nums = document.querySelectorAll('[data-count]');
+  if (!nums.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const run = (el) => {
+    const target = parseInt(el.dataset.count, 10);
+    const start = performance.now();
+    const duration = 1400;
+    const tick = (now) => {
+      const p = Math.min((now - start) / duration, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        run(e.target);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  nums.forEach((n) => io.observe(n));
+}
+document.addEventListener('DOMContentLoaded', initCountUp);

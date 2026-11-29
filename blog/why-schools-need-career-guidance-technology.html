@@ -60,13 +60,13 @@
   <link rel="stylesheet" href="../styles.css">
   <meta property="og:image" content="https://www.pluxins.com/assets/og-image.jpg">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
         <a href="../index.html" class="hover:text-slate-900">Home</a>
@@ -104,16 +104,17 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/mockups/school-ai-32.webp" alt="" decoding="async"></figure>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#reading-topic-1">The Current State: Broken Career Guidance</a></li><li><a href="#reading-topic-2">5 Reasons Schools Need Career Tech</a></li><li><a href="#reading-topic-3">What Good Career Guidance Tech Looks Like</a></li><li><a href="#reading-topic-4">ROI for Schools</a></li><li><a href="#reading-topic-5">Implementation: Getting Started</a></li><li><a href="#reading-topic-6">The Bottom Line</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
         In 2025, students have more career options than ever before - data science, AI engineering, content creation, sustainable energy. Yet most schools still rely on a single counselor (if any) giving generic advice. Here's why technology-enabled career guidance is no longer optional.
       </p>
 
-      <h2>The Current State: Broken Career Guidance</h2>
+      <h2 id="reading-topic-1">The Current State: Broken Career Guidance</h2>
 
       <div class="grid md:grid-cols-2 gap-4 my-8">
         <div class="p-5 rounded-xl bg-red-500/5 border border-red-500/10">
@@ -138,7 +139,7 @@
         </div>
       </div>
 
-      <h2>5 Reasons Schools Need Career Tech</h2>
+      <h2 id="reading-topic-2">5 Reasons Schools Need Career Tech</h2>
 
       <h3>1. Career Landscape Is Changing Faster Than Ever</h3>
       <p>Jobs that didn't exist 5 years ago are now in high demand. Human counselors can't keep up with:</p>
@@ -187,14 +188,12 @@
         <li>Data on which recommendations worked</li>
       </ul>
 
-      <h2>What Good Career Guidance Tech Looks Like</h2>
+      <h2 id="reading-topic-3">What Good Career Guidance Tech Looks Like</h2>
 
       <div class="space-y-6 my-8">
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center">
-              <i data-lucide="clipboard-check" class="w-5 h-5 text-blue-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/clipboard-check.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Aptitude & Interest Assessment</h4>
           </div>
           <p class="text-sm text-slate-600">Scientifically validated assessments that identify strengths, interests, and personality traits. Not just "you should be a doctor" but nuanced understanding of fit.</p>
@@ -202,9 +201,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center">
-              <i data-lucide="git-branch" class="w-5 h-5 text-green-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/git-branch.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Career Path Visualization</h4>
           </div>
           <p class="text-sm text-slate-600">Show students the journey: "To become a Data Scientist, you need: Class 11-12 Science → B.Tech/B.Sc → Skills in Python, ML → Entry roles → Growth path"</p>
@@ -212,9 +209,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
-              <i data-lucide="building" class="w-5 h-5 text-purple-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/building.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">College & Course Database</h4>
           </div>
           <p class="text-sm text-slate-600">Comprehensive, updated database of colleges, courses, entrance exams, fees, placements - filtered by student profile and preferences.</p>
@@ -222,9 +217,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-orange-500/10 flex items-center justify-center">
-              <i data-lucide="indian-rupee" class="w-5 h-5 text-orange-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/indian-rupee.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Scholarship Matching</h4>
           </div>
           <p class="text-sm text-slate-600">Automatic matching with scholarships based on category, income, merit, and location. Application deadline reminders and guidance.</p>
@@ -232,16 +225,14 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center">
-              <i data-lucide="users" class="w-5 h-5 text-cyan-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/users.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Parent Dashboard</h4>
           </div>
           <p class="text-sm text-slate-600">Help parents understand their child's aptitude, explore career options together, and plan finances for education.</p>
         </div>
       </div>
 
-      <h2>ROI for Schools</h2>
+      <h2 id="reading-topic-4">ROI for Schools</h2>
 
       <div class="overflow-x-auto my-8">
         <table class="w-full border-collapse text-sm">
@@ -272,7 +263,7 @@
         </table>
       </div>
 
-      <h2>Implementation: Getting Started</h2>
+      <h2 id="reading-topic-5">Implementation: Getting Started</h2>
 
       <ol>
         <li><strong>Start with Class 8-10:</strong> These are the critical decision-making years</li>
@@ -282,7 +273,7 @@
         <li><strong>Iterate:</strong> Use data to improve recommendations</li>
       </ol>
 
-      <h2>The Bottom Line</h2>
+      <h2 id="reading-topic-6">The Bottom Line</h2>
 
       <p>Career guidance technology isn't about replacing human counselors - it's about giving them superpowers. It's about ensuring every student, regardless of which school they attend, has access to quality career information and personalized guidance.</p>
 
@@ -299,7 +290,7 @@
       </div>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Footer -->
   <!-- @include footer -->
