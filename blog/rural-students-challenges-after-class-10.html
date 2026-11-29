@@ -61,13 +61,13 @@
   <link rel="stylesheet" href="../styles.css">
   <meta property="og:image" content="https://www.pluxins.com/assets/og-image.jpg">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
         <a href="../index.html" class="hover:text-slate-900">Home</a>
@@ -105,16 +105,17 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/mockups/school-ai-32.webp" alt="" decoding="async"></figure>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#reading-topic-1">The Numbers That Matter</a></li><li><a href="#reading-topic-2">Challenge 1: The Information Desert</a></li><li><a href="#reading-topic-3">Challenge 2: Limited Stream Options</a></li><li><a href="#reading-topic-4">Challenge 3: The Financial Squeeze</a></li><li><a href="#reading-topic-5">Challenge 4: Gender Amplification</a></li><li><a href="#reading-topic-6">Challenge 5: The Wrong Choices</a></li><li><a href="#reading-topic-7">What Can Actually Help?</a></li><li><a href="#reading-topic-8">The Opportunity</a></li><li><a href="#reading-topic-9">What I&#x27;m Building</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
         Every year, millions of rural students complete Class 10 in India. For many, this is where their educational journey hits an invisible wall - not because of ability, but because of systemic challenges that urban students rarely face. This is the story we don't talk about enough.
       </p>
 
-      <h2>The Numbers That Matter</h2>
+      <h2 id="reading-topic-1">The Numbers That Matter</h2>
 
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
         <div class="p-4 rounded-xl bg-orange-500/10 border border-orange-500/20 text-center">
@@ -135,7 +136,7 @@
         </div>
       </div>
 
-      <h2>Challenge 1: The Information Desert</h2>
+      <h2 id="reading-topic-2">Challenge 1: The Information Desert</h2>
 
       <p>When an urban student wonders "What should I do after 10th?", they have:</p>
       <ul>
@@ -160,7 +161,7 @@
         <cite class="text-sm text-gray-500">- Student from Jharkhand</cite>
       </blockquote>
 
-      <h2>Challenge 2: Limited Stream Options</h2>
+      <h2 id="reading-topic-3">Challenge 2: Limited Stream Options</h2>
 
       <p>Urban students choose from Science, Commerce, Arts, with specializations. Rural reality:</p>
 
@@ -195,7 +196,7 @@
 
       <p>A student interested in engineering may have to travel 20-50 km daily to attend a school with Science stream. Many families can't afford this.</p>
 
-      <h2>Challenge 3: The Financial Squeeze</h2>
+      <h2 id="reading-topic-4">Challenge 3: The Financial Squeeze</h2>
 
       <p>Class 11-12 is often where education costs spike:</p>
 
@@ -208,7 +209,7 @@
 
       <p>For a family earning ₹8,000-15,000/month, these costs are impossible without loans or sacrificing other children's education.</p>
 
-      <h2>Challenge 4: Gender Amplification</h2>
+      <h2 id="reading-topic-5">Challenge 4: Gender Amplification</h2>
 
       <p>For rural girls, Class 10 is often the end point:</p>
 
@@ -220,7 +221,7 @@
         <li>Lack of female role models in higher education/careers</li>
       </ul>
 
-      <h2>Challenge 5: The Wrong Choices</h2>
+      <h2 id="reading-topic-6">Challenge 5: The Wrong Choices</h2>
 
       <p>Without proper guidance, rural students often make suboptimal choices:</p>
 
@@ -247,7 +248,7 @@
         </div>
       </div>
 
-      <h2>What Can Actually Help?</h2>
+      <h2 id="reading-topic-7">What Can Actually Help?</h2>
 
       <h3>1. Technology-Based Career Guidance</h3>
       <p>Mobile-first platforms that work offline, providing:</p>
@@ -276,7 +277,7 @@
         <li>NGO support programs</li>
       </ul>
 
-      <h2>The Opportunity</h2>
+      <h2 id="reading-topic-8">The Opportunity</h2>
 
       <p>This is not just a social problem - it's an opportunity. EdTech that genuinely serves rural students will find:</p>
 
@@ -289,7 +290,7 @@
 
       <p>The student who gets proper guidance after Class 10 becomes the first engineer, doctor, or entrepreneur in their village - and then guides the next generation.</p>
 
-      <h2>What I'm Building</h2>
+      <h2 id="reading-topic-9">What I'm Building</h2>
 
       <p>This is why I'm working on ClassGini - a Student Success OS that works for rural schools, not just urban ones. Features designed for this reality:</p>
 
@@ -314,7 +315,7 @@
       </div>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Footer -->
   <!-- @include footer -->

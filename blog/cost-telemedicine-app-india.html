@@ -87,13 +87,13 @@
   <link rel="stylesheet" href="../styles.css">
   <meta property="og:image" content="https://www.pluxins.com/assets/og-image.jpg">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
         <a href="../index.html" class="hover:text-slate-900">Home</a>
@@ -131,6 +131,7 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/mockups/docty-43.webp" alt="" decoding="async"></figure>
 
   <!-- Featured Image -->
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
@@ -143,14 +144,14 @@
   </div>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#reading-topic-1">Quick Answer: Telemedicine App Costs</a></li><li><a href="#reading-topic-2">Feature-wise Cost Breakdown</a></li><li><a href="#reading-topic-3">Platform Breakdown</a></li><li><a href="#reading-topic-4">Monthly Running Costs</a></li><li><a href="#reading-topic-5">Compliance &amp; Legal Costs</a></li><li><a href="#reading-topic-6">Tech Stack Recommendation</a></li><li><a href="#reading-topic-7">Cost-Saving Tips</a></li><li><a href="#reading-topic-8">Timeline: From Zero to Launch</a></li><li><a href="#reading-topic-9">Should You Build or Buy?</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
         India's telemedicine market is projected to reach $5.5 billion by 2025. Whether you're a hospital chain, healthcare startup, or investor, understanding the real costs of building a telemedicine platform is crucial. Here's the most detailed breakdown you'll find.
       </p>
 
-      <h2>Quick Answer: Telemedicine App Costs</h2>
+      <h2 id="reading-topic-1">Quick Answer: Telemedicine App Costs</h2>
 
       <div class="overflow-x-auto my-8">
         <table class="w-full border-collapse">
@@ -181,7 +182,7 @@
         </table>
       </div>
 
-      <h2>Feature-wise Cost Breakdown</h2>
+      <h2 id="reading-topic-2">Feature-wise Cost Breakdown</h2>
 
       <h3>Core Features (Must Have)</h3>
 
@@ -282,7 +283,7 @@
         </table>
       </div>
 
-      <h2>Platform Breakdown</h2>
+      <h2 id="reading-topic-3">Platform Breakdown</h2>
 
       <div class="grid md:grid-cols-3 gap-4 my-8">
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 text-center">
@@ -307,7 +308,7 @@
 
       <p><strong>Pro Tip:</strong> Using React Native or Flutter, you can build Android + iOS from one codebase, saving 30-40% on mobile development costs.</p>
 
-      <h2>Monthly Running Costs</h2>
+      <h2 id="reading-topic-4">Monthly Running Costs</h2>
 
       <div class="overflow-x-auto my-8">
         <table class="w-full border-collapse text-sm">
@@ -360,7 +361,7 @@
         </table>
       </div>
 
-      <h2>Compliance & Legal Costs</h2>
+      <h2 id="reading-topic-5">Compliance & Legal Costs</h2>
 
       <p>Healthcare apps in India must comply with several regulations:</p>
 
@@ -371,7 +372,7 @@
         <li><strong>Company Registration & Licenses:</strong> ₹50K-2 lakhs depending on structure.</li>
       </ul>
 
-      <h2>Tech Stack Recommendation</h2>
+      <h2 id="reading-topic-6">Tech Stack Recommendation</h2>
 
       <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 my-8">
         <h4 class="font-semibold text-slate-900 mb-4">Recommended Stack for India</h4>
@@ -403,7 +404,7 @@
         </div>
       </div>
 
-      <h2>Cost-Saving Tips</h2>
+      <h2 id="reading-topic-7">Cost-Saving Tips</h2>
 
       <ol>
         <li><strong>Start with MVP:</strong> Launch with video calls + booking. Add features based on user feedback.</li>
@@ -413,7 +414,7 @@
         <li><strong>Open Source:</strong> Use Jitsi for video (free) if budget is tight.</li>
       </ol>
 
-      <h2>Timeline: From Zero to Launch</h2>
+      <h2 id="reading-topic-8">Timeline: From Zero to Launch</h2>
 
       <div class="space-y-4 my-8">
         <div class="flex items-start gap-4">
@@ -454,7 +455,7 @@
         </div>
       </div>
 
-      <h2>Should You Build or Buy?</h2>
+      <h2 id="reading-topic-9">Should You Build or Buy?</h2>
 
       <div class="grid md:grid-cols-2 gap-4 my-8">
         <div class="p-5 rounded-xl bg-green-500/5 border border-green-500/10">
@@ -488,7 +489,7 @@
       </div>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Footer -->
   <!-- @include footer -->

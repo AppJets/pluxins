@@ -62,13 +62,13 @@
   <link rel="stylesheet" href="../styles.css">
   <meta property="og:image" content="https://www.pluxins.com/assets/og-image.jpg">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
         <a href="../index.html" class="hover:text-slate-900">Home</a>
@@ -106,21 +106,16 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/editorial/collaborate.webp" alt="" decoding="async"></figure>
 
   <!-- Featured Image -->
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
     <div class="aspect-video rounded-2xl bg-gradient-to-br from-green-500/20 to-emerald-500/20 border border-slate-200 flex items-center justify-center">
       <div class="text-center">
         <div class="flex items-center justify-center gap-2 mb-4">
-          <div class="w-12 h-12 rounded-full bg-green-500/20 flex items-center justify-center">
-            <i data-lucide="user" class="w-6 h-6 text-green-600"></i>
-          </div>
-          <div class="w-12 h-12 rounded-full bg-green-500/20 flex items-center justify-center">
-            <i data-lucide="user" class="w-6 h-6 text-green-600"></i>
-          </div>
-          <div class="w-12 h-12 rounded-full bg-green-500/20 flex items-center justify-center">
-            <i data-lucide="cpu" class="w-6 h-6 text-green-600"></i>
-          </div>
+          <img class="chrome-tile w-12 h-12" src="/assets/icons/chrome/user.svg" alt="" width="48" height="48" loading="lazy">
+          <img class="chrome-tile w-12 h-12" src="/assets/icons/chrome/user.svg" alt="" width="48" height="48" loading="lazy">
+          <img class="chrome-tile w-12 h-12" src="/assets/icons/chrome/cpu.svg" alt="" width="48" height="48" loading="lazy">
         </div>
         <div class="text-xl font-bold text-slate-900">2 Humans + AI = Complete Team</div>
         <div class="text-slate-600">The new startup playbook</div>
@@ -129,14 +124,14 @@
   </div>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#reading-topic-1">The New Reality: AI as Your Team Multiplier</a></li><li><a href="#reading-topic-2">The Ideal Small Team Structure</a></li><li><a href="#reading-topic-3">The Tech Stack That Enables Small Teams</a></li><li><a href="#reading-topic-4">The 12-Week Launch Plan</a></li><li><a href="#reading-topic-5">Leverage AI for Everything</a></li><li><a href="#reading-topic-6">What NOT to Do</a></li><li><a href="#reading-topic-7">Case Study: 2-Person AI Startup</a></li><li><a href="#reading-topic-8">The Bottom Line</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
         The startup playbook has changed. In 2025, a team of 2-3 people with AI assistance can build products that would have required 10+ people just a few years ago. Here's exactly how to do it.
       </p>
 
-      <h2>The New Reality: AI as Your Team Multiplier</h2>
+      <h2 id="reading-topic-1">The New Reality: AI as Your Team Multiplier</h2>
 
       <p>Before we dive into tactics, let's acknowledge the shift:</p>
 
@@ -149,27 +144,21 @@
 
       <p>This means a small team can focus on <em>what to build</em> rather than getting stuck on <em>how to build</em>.</p>
 
-      <h2>The Ideal Small Team Structure</h2>
+      <h2 id="reading-topic-2">The Ideal Small Team Structure</h2>
 
       <div class="grid md:grid-cols-3 gap-4 my-8">
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 text-center">
-          <div class="w-14 h-14 rounded-full bg-blue-500/10 flex items-center justify-center mx-auto mb-3">
-            <i data-lucide="crown" class="w-7 h-7 text-blue-600"></i>
-          </div>
+          <img class="chrome-tile w-14 h-14 mx-auto mb-3" src="/assets/icons/chrome/crown.svg" alt="" width="56" height="56" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-1">Founder/CEO</h4>
           <p class="text-xs text-slate-600">Product vision, customer development, sales, fundraising</p>
         </div>
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 text-center">
-          <div class="w-14 h-14 rounded-full bg-green-500/10 flex items-center justify-center mx-auto mb-3">
-            <i data-lucide="code" class="w-7 h-7 text-green-600"></i>
-          </div>
+          <img class="chrome-tile w-14 h-14 mx-auto mb-3" src="/assets/icons/chrome/code.svg" alt="" width="56" height="56" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-1">Technical Lead</h4>
           <p class="text-xs text-slate-600">Architecture, core development, AI integration, deployment</p>
         </div>
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 text-center">
-          <div class="w-14 h-14 rounded-full bg-purple-500/10 flex items-center justify-center mx-auto mb-3">
-            <i data-lucide="palette" class="w-7 h-7 text-purple-600"></i>
-          </div>
+          <img class="chrome-tile w-14 h-14 mx-auto mb-3" src="/assets/icons/chrome/palette.svg" alt="" width="56" height="56" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-1">Design/Growth</h4>
           <p class="text-xs text-slate-600">UI/UX, landing pages, content, marketing (often part-time)</p>
         </div>
@@ -177,7 +166,7 @@
 
       <p>Note: In many successful AI startups, the "Founder/CEO" and "Technical Lead" are the same person. That's fine - maybe even preferable for early stage.</p>
 
-      <h2>The Tech Stack That Enables Small Teams</h2>
+      <h2 id="reading-topic-3">The Tech Stack That Enables Small Teams</h2>
 
       <div class="overflow-x-auto my-8">
         <table class="w-full border-collapse text-sm">
@@ -228,7 +217,7 @@
         </table>
       </div>
 
-      <h2>The 12-Week Launch Plan</h2>
+      <h2 id="reading-topic-4">The 12-Week Launch Plan</h2>
 
       <h3>Weeks 1-2: Validation</h3>
       <ul>
@@ -270,16 +259,14 @@
         <li>Create a clear pricing page</li>
       </ul>
 
-      <h2>Leverage AI for Everything</h2>
+      <h2 id="reading-topic-5">Leverage AI for Everything</h2>
 
       <p>Here's how to use AI to 10x your small team's output:</p>
 
       <div class="space-y-4 my-8">
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center">
-              <i data-lucide="code" class="w-5 h-5 text-blue-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/code.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Coding: Cursor + Claude</h4>
           </div>
           <p class="text-sm text-slate-600">Write prompts like "Create a React component for a pricing table with 3 tiers, using Tailwind CSS, with a monthly/annual toggle." Get 80% of the code, refine the rest.</p>
@@ -287,9 +274,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center">
-              <i data-lucide="file-text" class="w-5 h-5 text-green-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/file-text.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Content: Claude + ChatGPT</h4>
           </div>
           <p class="text-sm text-slate-600">Generate blog posts, documentation, email sequences, social content. Always edit for your voice, but start with AI drafts.</p>
@@ -297,9 +282,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
-              <i data-lucide="image" class="w-5 h-5 text-purple-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/image.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Design: Midjourney + Figma AI</h4>
           </div>
           <p class="text-sm text-slate-600">Generate illustrations, social images, app mockups. Use Figma's AI features for layouts and variations.</p>
@@ -307,16 +290,14 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-orange-500/10 flex items-center justify-center">
-              <i data-lucide="search" class="w-5 h-5 text-orange-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/search.svg" alt="" width="40" height="40" loading="lazy">
             <h4 class="font-semibold text-slate-900">Research: Perplexity + ChatGPT</h4>
           </div>
           <p class="text-sm text-slate-600">Competitor analysis, market research, technical deep-dives. Get summaries instead of spending hours reading.</p>
         </div>
       </div>
 
-      <h2>What NOT to Do</h2>
+      <h2 id="reading-topic-6">What NOT to Do</h2>
 
       <div class="p-6 rounded-xl bg-red-500/5 border border-red-500/20 my-8">
         <h4 class="text-red-600 font-semibold mb-4 flex items-center gap-2">
@@ -333,7 +314,7 @@
         </ul>
       </div>
 
-      <h2>Case Study: 2-Person AI Startup</h2>
+      <h2 id="reading-topic-7">Case Study: 2-Person AI Startup</h2>
 
       <p>Last year, two founders built an AI writing assistant that hit $10K MRR in 4 months:</p>
 
@@ -376,7 +357,7 @@
         </div>
       </div>
 
-      <h2>The Bottom Line</h2>
+      <h2 id="reading-topic-8">The Bottom Line</h2>
 
       <p>Building an AI startup with a small team in 2025 comes down to:</p>
 
@@ -401,7 +382,7 @@
       </div>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Footer -->
   <!-- @include footer -->

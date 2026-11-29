@@ -130,13 +130,13 @@
 
   <link rel="stylesheet" href="../styles.css">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Article Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Breadcrumb -->
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
@@ -188,6 +188,7 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/mockups/ai-app-development-32.webp" alt="" decoding="async"></figure>
 
   <!-- Featured Image -->
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
@@ -197,7 +198,7 @@
   </div>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#choosing-ai-model">1. Choosing the Right AI Model</a></li><li><a href="#architecture">2. Designing Your Architecture</a></li><li><a href="#implementation">3. Implementation Best Practices</a></li><li><a href="#cost-optimization">4. Cost Optimization Strategies</a></li><li><a href="#production">5. Production Deployment</a></li><li><a href="#conclusion">Conclusion</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
@@ -320,7 +321,7 @@ async function processAIRequest(prompt, options = {}) {
       </p>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Author Box -->
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">

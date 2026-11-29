@@ -76,13 +76,13 @@
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
   <link rel="stylesheet" href="../styles.css">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Article Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
         <a href="../index.html" class="hover:text-slate-900">Home</a>
@@ -127,6 +127,7 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/mockups/school-ai-32.webp" alt="" decoding="async"></figure>
 
   <!-- Featured Image -->
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
@@ -140,7 +141,7 @@
   </div>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#challenge">The Challenge</a></li><li><a href="#architecture">System Architecture</a></li><li><a href="#adaptive-learning">Adaptive Learning Algorithm</a></li><li><a href="#prompt-engineering">Prompt Engineering Secrets</a></li><li><a href="#results">Results &amp; Impact</a></li><li><a href="#lessons">Key Lessons Learned</a></li><li><a href="#tech-stack">Tech Stack</a></li><li><a href="#reading-topic-8">What&#x27;s Next</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
@@ -235,30 +236,22 @@ async function retrieveContext(query, studentGrade, subject) {
 
       <div class="grid md:grid-cols-2 gap-4 my-8">
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-          <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center mb-3">
-            <i data-lucide="book-open" class="w-5 h-5 text-blue-600"></i>
-          </div>
+          <img class="chrome-tile w-10 h-10 mb-3" src="/assets/icons/chrome/book-open.svg" alt="" width="40" height="40" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-2">Concept Teacher Agent</h4>
           <p class="text-sm text-slate-600">Explains concepts using analogies, examples, and step-by-step breakdowns. Adapts language complexity to student level.</p>
         </div>
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-          <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center mb-3">
-            <i data-lucide="calculator" class="w-5 h-5 text-green-600"></i>
-          </div>
+          <img class="chrome-tile w-10 h-10 mb-3" src="/assets/icons/chrome/calculator.svg" alt="" width="40" height="40" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-2">Problem Solver Agent</h4>
           <p class="text-sm text-slate-600">Guides students through problems using Socratic method. Never gives direct answers; asks leading questions instead.</p>
         </div>
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-          <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center mb-3">
-            <i data-lucide="target" class="w-5 h-5 text-purple-600"></i>
-          </div>
+          <img class="chrome-tile w-10 h-10 mb-3" src="/assets/icons/chrome/target.svg" alt="" width="40" height="40" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-2">Assessment Agent</h4>
           <p class="text-sm text-slate-600">Creates personalized quizzes, identifies weak areas, and tracks mastery of concepts over time.</p>
         </div>
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-          <div class="w-10 h-10 rounded-lg bg-orange-500/10 flex items-center justify-center mb-3">
-            <i data-lucide="compass" class="w-5 h-5 text-orange-600"></i>
-          </div>
+          <img class="chrome-tile w-10 h-10 mb-3" src="/assets/icons/chrome/compass.svg" alt="" width="40" height="40" loading="lazy">
           <h4 class="font-semibold text-slate-900 mb-2">Career Advisor Agent</h4>
           <p class="text-sm text-slate-600">Maps student interests and abilities to career paths. Provides guidance on streams, colleges, and entrance exams.</p>
         </div>
@@ -413,7 +406,7 @@ make the student feel smart when they figure it out themselves.</code></pre>
         </table>
       </div>
 
-      <h2>What's Next</h2>
+      <h2 id="reading-topic-8">What's Next</h2>
 
       <p>We're now working on:</p>
       <ul>
@@ -436,7 +429,7 @@ make the student feel smart when they figure it out themselves.</code></pre>
       </div>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Author & Related Posts -->
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">

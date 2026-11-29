@@ -60,13 +60,13 @@
   <link rel="stylesheet" href="../styles.css">
   <meta property="og:image" content="https://www.pluxins.com/assets/og-image.jpg">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-article font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Header -->
-  <header class="pt-24 pb-8">
+  <header class="reading-hero pt-24 pb-8">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
         <a href="../index.html" class="hover:text-slate-900">Home</a>
@@ -104,16 +104,17 @@
       </div>
     </div>
   </header>
+  <figure class="reading-cover"><img class="reading-cover-image" src="/assets/editorial/security.webp" alt="" decoding="async"></figure>
 
   <!-- Article Content -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="reading-layout"><aside class="reading-aside"><nav aria-label="On this page"><p>On this page</p><ul><li><a href="#reading-topic-1">The Compliance Burden on SMEs</a></li><li><a href="#reading-topic-2">Types of Compliance AI Can Automate</a></li><li><a href="#reading-topic-3">How AI Compliance Automation Works</a></li><li><a href="#reading-topic-4">Cost Comparison: Manual vs AI</a></li><li><a href="#reading-topic-5">Getting Started: 4-Week Plan</a></li><li><a href="#reading-topic-6">Choosing the Right Tool</a></li><li><a href="#reading-topic-7">What AI Can&#x27;t Do (Yet)</a></li></ul></nav></aside><article class="reading-article max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="blog-content">
 
       <p class="lead">
         Indian SMEs face 50+ compliance requirements across GST, labor laws, environmental regulations, and industry-specific rules. Most handle this manually, risking penalties and wasting hours on paperwork. AI is changing this - here's how to automate compliance without enterprise budgets.
       </p>
 
-      <h2>The Compliance Burden on SMEs</h2>
+      <h2 id="reading-topic-1">The Compliance Burden on SMEs</h2>
 
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
         <div class="p-4 rounded-xl bg-red-500/10 border border-red-500/20 text-center">
@@ -134,14 +135,12 @@
         </div>
       </div>
 
-      <h2>Types of Compliance AI Can Automate</h2>
+      <h2 id="reading-topic-2">Types of Compliance AI Can Automate</h2>
 
       <div class="space-y-6 my-8">
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center">
-              <i data-lucide="receipt" class="w-5 h-5 text-green-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/receipt.svg" alt="" width="40" height="40" loading="lazy">
             <h3 class="font-semibold text-slate-900">Tax Compliance (GST, TDS, Income Tax)</h3>
           </div>
           <ul class="text-sm text-slate-600 space-y-1">
@@ -154,9 +153,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center">
-              <i data-lucide="users" class="w-5 h-5 text-blue-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/users.svg" alt="" width="40" height="40" loading="lazy">
             <h3 class="font-semibold text-slate-900">Labor Law Compliance</h3>
           </div>
           <ul class="text-sm text-slate-600 space-y-1">
@@ -169,9 +166,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
-              <i data-lucide="file-text" class="w-5 h-5 text-purple-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/file-text.svg" alt="" width="40" height="40" loading="lazy">
             <h3 class="font-semibold text-slate-900">Contract & Legal Compliance</h3>
           </div>
           <ul class="text-sm text-slate-600 space-y-1">
@@ -184,9 +179,7 @@
 
         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
           <div class="flex items-center gap-3 mb-3">
-            <div class="w-10 h-10 rounded-lg bg-orange-500/10 flex items-center justify-center">
-              <i data-lucide="factory" class="w-5 h-5 text-orange-600"></i>
-            </div>
+            <img class="chrome-tile w-10 h-10" src="/assets/icons/chrome/factory.svg" alt="" width="40" height="40" loading="lazy">
             <h3 class="font-semibold text-slate-900">Industry-Specific Compliance</h3>
           </div>
           <ul class="text-sm text-slate-600 space-y-1">
@@ -198,7 +191,7 @@
         </div>
       </div>
 
-      <h2>How AI Compliance Automation Works</h2>
+      <h2 id="reading-topic-3">How AI Compliance Automation Works</h2>
 
       <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 my-8">
         <h4 class="font-semibold text-slate-900 mb-4">The AI Compliance Flow</h4>
@@ -251,7 +244,7 @@
         </div>
       </div>
 
-      <h2>Cost Comparison: Manual vs AI</h2>
+      <h2 id="reading-topic-4">Cost Comparison: Manual vs AI</h2>
 
       <div class="overflow-x-auto my-8">
         <table class="w-full border-collapse text-sm">
@@ -292,7 +285,7 @@
         </table>
       </div>
 
-      <h2>Getting Started: 4-Week Plan</h2>
+      <h2 id="reading-topic-5">Getting Started: 4-Week Plan</h2>
 
       <div class="space-y-4 my-8">
         <div class="flex items-start gap-4">
@@ -333,7 +326,7 @@
         </div>
       </div>
 
-      <h2>Choosing the Right Tool</h2>
+      <h2 id="reading-topic-6">Choosing the Right Tool</h2>
 
       <p>Look for these features:</p>
       <ul>
@@ -345,7 +338,7 @@
         <li><strong>Support:</strong> Human help when AI can't figure something out</li>
       </ul>
 
-      <h2>What AI Can't Do (Yet)</h2>
+      <h2 id="reading-topic-7">What AI Can't Do (Yet)</h2>
 
       <p>Be realistic about limitations:</p>
       <ul>
@@ -368,7 +361,7 @@
       </div>
 
     </div>
-  </article>
+  </article></div>
 
   <!-- Footer -->
   <!-- @include footer -->

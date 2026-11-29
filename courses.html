@@ -67,13 +67,13 @@
   <link rel="canonical" href="https://www.pluxins.com/courses.html">
   <meta property="og:image" content="https://www.pluxins.com/assets/og-image.jpg">
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="pluxins-inner inner-hub font-sans antialiased">
 
   <!-- Navigation -->
   <!-- @include header -->
 
   <!-- Hero Section -->
-  <section class="pt-32 pb-16 relative">
+  <section class="inner-lead inner-lead-hub pt-32 pb-16 relative">
     <div class="absolute inset-0">
       <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-green-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
       <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-violet-500/8 rounded-full blur-3xl animate-pulse-slow delay-1000"></div>
@@ -90,6 +90,7 @@
         <p class="text-xl text-slate-600 mb-8">Hands-on training programs to help you leverage AI for video creation, app development, and productivity.</p>
       </div>
     </div>
+  <figure class="inner-hub-media hub-trio"><div class="hub-shot"><img src="/assets/mockups/ai-video-studio-32.webp" alt="AI Video Studio preview" width="1200" height="800" decoding="async"><span class="hub-cap float-chip"><img src="/assets/icons/chrome/clapperboard.svg" alt="" width="32" height="32"><span>AI Video Studio</span></span></div><div class="hub-shot"><img src="/assets/mockups/ai-app-development-32.webp" alt="AI App Development preview" width="1200" height="800" decoding="async"><span class="hub-cap float-chip"><img src="/assets/icons/chrome/smartphone.svg" alt="" width="32" height="32"><span>AI App Development</span></span></div><div class="hub-shot"><img src="/assets/mockups/claude-training-32.webp" alt="Claude Training preview" width="1200" height="800" decoding="async"><span class="hub-cap float-chip"><img src="/assets/icons/chrome/sparkles.svg" alt="" width="32" height="32"><span>Claude Training</span></span></div></figure>
   </section>
 
   <!-- Courses Grid -->
@@ -100,9 +101,7 @@
         <!-- AI Video Studio -->
         <div class="bg-slate-50 rounded-3xl border border-slate-200 overflow-hidden hover:border-pink-500/30 transition-all duration-300 flex flex-col">
           <div class="aspect-video bg-gradient-to-br from-pink-500/20 to-pink-600/5 flex items-center justify-center relative">
-            <div class="w-20 h-20 rounded-3xl bg-pink-500/20 flex items-center justify-center">
-              <i data-lucide="video" class="w-10 h-10 text-pink-600"></i>
-            </div>
+            <img class="chrome-tile w-20 h-20" src="/assets/icons/chrome/video.svg" alt="" width="80" height="80" loading="lazy">
             <div class="absolute top-4 right-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pink-500/20 text-pink-700 text-xs font-medium">
               <i data-lucide="calendar" class="w-3 h-3"></i>
               7 Days
@@ -160,9 +159,7 @@
             MOST POPULAR
           </div>
           <div class="aspect-video bg-gradient-to-br from-cyan-500/20 to-cyan-600/5 flex items-center justify-center relative mt-6">
-            <div class="w-20 h-20 rounded-3xl bg-cyan-500/20 flex items-center justify-center">
-              <i data-lucide="smartphone" class="w-10 h-10 text-cyan-600"></i>
-            </div>
+            <img class="chrome-tile w-20 h-20" src="/assets/icons/chrome/smartphone.svg" alt="" width="80" height="80" loading="lazy">
             <div class="absolute top-4 right-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cyan-500/20 text-cyan-700 text-xs font-medium">
               <i data-lucide="calendar" class="w-3 h-3"></i>
               30 Days
@@ -221,9 +218,7 @@
         <!-- Claude Training -->
         <div class="bg-slate-50 rounded-3xl border border-slate-200 overflow-hidden hover:border-violet-500/30 transition-all duration-300 flex flex-col">
           <div class="aspect-video bg-gradient-to-br from-violet-500/20 to-violet-600/5 flex items-center justify-center relative">
-            <div class="w-20 h-20 rounded-3xl bg-violet-500/20 flex items-center justify-center">
-              <i data-lucide="brain" class="w-10 h-10 text-violet-600"></i>
-            </div>
+            <img class="chrome-tile w-20 h-20" src="/assets/icons/chrome/brain.svg" alt="" width="80" height="80" loading="lazy">
             <div class="absolute top-4 right-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-violet-500/20 text-violet-700 text-xs font-medium">
               <i data-lucide="calendar" class="w-3 h-3"></i>
               7 Days
@@ -288,30 +283,22 @@
       </div>
       <div class="grid md:grid-cols-4 gap-6">
         <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 text-center">
-          <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mx-auto mb-4">
-            <i data-lucide="user-check" class="w-6 h-6 text-brand-400"></i>
-          </div>
+          <img class="chrome-tile w-12 h-12 mx-auto mb-4" src="/assets/icons/chrome/user-check.svg" alt="" width="48" height="48" loading="lazy">
           <h3 class="font-semibold mb-2">Expert Instructor</h3>
           <p class="text-sm text-slate-600">Learn from a seasoned developer with real industry experience</p>
         </div>
         <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 text-center">
-          <div class="w-12 h-12 rounded-xl bg-green-500/10 flex items-center justify-center mx-auto mb-4">
-            <i data-lucide="code-2" class="w-6 h-6 text-green-600"></i>
-          </div>
+          <img class="chrome-tile w-12 h-12 mx-auto mb-4" src="/assets/icons/chrome/code-2.svg" alt="" width="48" height="48" loading="lazy">
           <h3 class="font-semibold mb-2">Hands-on Projects</h3>
           <p class="text-sm text-slate-600">Build real projects you can add to your portfolio</p>
         </div>
         <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 text-center">
-          <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mx-auto mb-4">
-            <i data-lucide="headphones" class="w-6 h-6 text-blue-600"></i>
-          </div>
+          <img class="chrome-tile w-12 h-12 mx-auto mb-4" src="/assets/icons/chrome/headphones.svg" alt="" width="48" height="48" loading="lazy">
           <h3 class="font-semibold mb-2">1-on-1 Support</h3>
           <p class="text-sm text-slate-600">Get personal guidance and doubt clearing sessions</p>
         </div>
         <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 text-center">
-          <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-4">
-            <i data-lucide="award" class="w-6 h-6 text-orange-600"></i>
-          </div>
+          <img class="chrome-tile w-12 h-12 mx-auto mb-4" src="/assets/icons/chrome/award.svg" alt="" width="48" height="48" loading="lazy">
           <h3 class="font-semibold mb-2">Certificate</h3>
           <p class="text-sm text-slate-600">Get certified upon successful course completion</p>
         </div>
